@@ -1,0 +1,5 @@
+const stocks = [
+    {
+        symbol: "AAPL"
+    }
+];

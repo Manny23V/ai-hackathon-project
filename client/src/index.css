@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+:root{
+  --bg-dark: rgb(4, 31, 60);
+}
+
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  /* outline: 1px solid grey; */
+}
+
+body{
+  @apply bg-gradient-to-b from-slate-900 via-slate-800 to-slate-900 text-white;
+  font-family: Inter, Helvetica, sans-serif;
+  background-color: rgb(15 23 42 / var(--tw-bg-opacity, 1));
+}
